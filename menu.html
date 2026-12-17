@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Electronic Mail - Mailbox</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="window">
+    <header class="titlebar"><a href="index.html">✉ ELECTRONIC MAIL</a><span>MAILBOX.DIR</span></header>
+    <section class="page">
+      <div class="page-heading">
+        <div><p class="eyebrow">MAIN DIRECTORY</p><h1>Mailbox menu</h1></div>
+        <a class="button" href="collection.html">▣ COLLECTION</a>
+      </div>
+      <div class="toolbar"><a class="button" href="preface.html">← PREFACE</a><span class="small-note">SELECT A MESSAGE OR EXPLORE</span></div>
+      <div class="mail-layout">
+        <aside class="decor-column">
+          <button class="decoration" data-decor="0" aria-label="Change decoration">✦</button>
+          <button class="decoration" data-decor="1" aria-label="Change decoration">☁</button>
+          <button class="decoration" data-decor="2" aria-label="Change decoration">✉</button>
+        </aside>
+        <div class="mail-grid">
+          <a class="mail-card" href="mail.html?id=1"><span class="mail-icon">▤</span><strong>MAIL_01</strong><small>OPEN MESSAGE ↗</small></a>
+          <a class="mail-card" href="mail.html?id=2"><span class="mail-icon">▤</span><strong>MAIL_02</strong><small>OPEN MESSAGE ↗</small></a>
+          <a class="mail-card" href="mail.html?id=3"><span class="mail-icon">▤</span><strong>MAIL_03</strong><small>OPEN MESSAGE ↗</small></a>
+          <a class="mail-card" href="mail.html?id=4"><span class="mail-icon">▤</span><strong>MAIL_04</strong><small>OPEN MESSAGE ↗</small></a>
+        </div>
+        <aside class="decor-column right-decor">
+          <button class="decoration" data-decor="3" aria-label="Change decoration">★</button>
+          <button class="decoration" data-decor="4" aria-label="Change decoration">♧</button>
+          <button class="decoration" data-decor="5" aria-label="Change decoration">?</button>
+        </aside>
+      </div>
+      <p id="decor-message" class="small-note decor-message">Some things here may be more than decoration...</p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

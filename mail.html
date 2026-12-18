@@ -12,14 +12,18 @@
     <section class="page reader-page">
       <p class="eyebrow">INCOMING MESSAGE</p>
       <h1 id="mail-title">MAIL_01</h1>
-      <div class="comic-placeholder">
-        <div><span class="comic-symbol">▧</span><strong>COMIC IMAGE AREA</strong><p>Your comic page or GIF will appear here.</p></div>
+      <div class="comic-stage">
+        <div class="comic-placeholder">
+          <div><span class="comic-symbol">▧</span><strong>COMIC IMAGE AREA</strong><p>Your comic page or GIF will appear here.</p></div>
+        </div>
+        <div class="comic-caption" id="comic-caption">Your dialogue or narration can sit here as editable website text.</div>
       </div>
       <div class="reader-controls">
         <button class="button" id="previous-page" type="button">◀ PREVIOUS</button>
         <span id="page-indicator">PAGE 1 / 3</span>
         <button class="button primary" id="next-page" type="button">NEXT ▶</button>
       </div>
+      <p class="completion-status" id="completion-status" aria-live="polite"></p>
       <div class="reader-bottom">
         <a class="button" href="menu.html">BACK TO MENU</a>
         <span id="mail-indicator">MAIL 01 OF 04</span>

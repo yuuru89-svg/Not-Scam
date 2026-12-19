@@ -113,9 +113,13 @@ async function renderCollection() {
     for (let id = 1; id <= MAIL_COUNT; id++) {
       const item = progress[`mail-${id}`];
       const li = document.createElement("li");
-      if (item && item.completed) li.textContent = `✓ COMPLETED  MAIL_0${id}`;
-      else if (item && item.currentPage > 1) li.textContent = `◐ IN PROGRESS  MAIL_0${id} (PAGE ${item.currentPage}/${MAIL_TOTAL_PAGES})`;
-      else li.textContent = `○ NOT STARTED  MAIL_0${id}`;
+      if (item && item.completed) {
+        li.textContent = `✓ COMPLETED MAIL_0${id}`;
+      } else if (item) {
+        li.textContent = `◐ IN PROGRESS MAIL_0${id} (PAGE ${item.currentPage}/3)`;
+      } else {
+        li.textContent = `○ NOT STARTED MAIL_0${id}`;
+      }
       list.appendChild(li);
     }
     if (statusEl) statusEl.textContent = "SYNCED WITH FIRESTORE";

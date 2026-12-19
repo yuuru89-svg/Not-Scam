@@ -1,0 +1,35 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ผู้เข้าชมอ่านและแก้ไขได้เฉพาะเอกสารของ UID ตัวเอง
+    match /visitors/{visitorId} {
+      allow create, read, update: if request.auth != null
+        && request.auth.uid == visitorId;
+
+      // บันทึกหนึ่งรายการต่อหนึ่ง session ผู้ใช้สร้าง/อ่านของตัวเองได้
+      match /visits/{visitId} {
+        allow create, read: if request.auth != null
+          && request.auth.uid == visitorId;
+        allow update: if request.auth != null
+          && request.auth.uid == visitorId;
+        allow delete: if false;
+      }
+
+      // ความคืบหน้าของจดหมายเป็นข้อมูลส่วนตัวของ Visitor ID นั้น
+      match /progress/{progressId} {
+        allow read, create, update: if request.auth != null
+          && request.auth.uid == visitorId
+          && request.resource.data.mailId is int
+          && request.resource.data.mailId >= 1
+          && request.resource.data.mailId <= 4
+          && request.resource.data.currentPage is int
+          && request.resource.data.currentPage >= 1
+          && request.resource.data.currentPage <= 3
+          && request.resource.data.totalPages == 3
+          && request.resource.data.completed is bool;
+        allow delete: if false;
+      }
+    }
+  }
+}

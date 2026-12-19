@@ -5,6 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Electronic Mail - Collection</title>
   <link rel="stylesheet" href="style.css">
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+  <script src="firebase-config.js"></script>
+  <script defer src="script.js"></script>
 </head>
 <body>
   <main class="window">
@@ -14,17 +19,17 @@
       <h1>Collection</h1>
       <article class="paper">
         <p class="paper-label">▣ VISITOR FILE</p>
-        <p>VISITOR: <strong id="collection-name">GUEST</strong></p>
+        <p>VISITOR: <strong id="collection-name">LOADING...</strong></p>
         <p>MESSAGES COMPLETED: <strong id="collection-count">0 / 4</strong></p>
         <hr>
         <ul id="collection-list" class="collection-list">
-          <li>○ MAIL_01</li><li>○ MAIL_02</li><li>○ MAIL_03</li><li>○ MAIL_04</li>
+          <li>Loading mailbox record...</li>
         </ul>
       </article>
-      <p class="small-note">A message is added only after you reach its final page. Progress is saved in this browser only.</p>
+      <p id="collection-status" class="small-note">CONNECTING TO FIRESTORE...</p>
+      <p class="small-note">Progress is linked to this anonymous visitor ID. Using another browser or clearing browser data may create a new visitor.</p>
       <a class="button back-button" href="menu.html">← BACK TO MENU</a>
     </section>
   </main>
-  <script src="script.js"></script>
 </body>
 </html>

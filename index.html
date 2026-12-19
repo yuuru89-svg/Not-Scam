@@ -5,6 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Electronic Mail - Welcome</title>
   <link rel="stylesheet" href="style.css">
+  <!-- Firebase SDK แบบ compat เหมาะกับเว็บ HTML ธรรมดาที่ใช้ GitHub Pages -->
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+  <script src="firebase-config.js"></script>
+  <script defer src="script.js"></script>
 </head>
 <body>
   <main class="window welcome-window">
@@ -20,10 +26,9 @@
           <button class="button primary" type="submit">ENTER ↗</button>
         </div>
       </form>
-      <p class="small-note">A preview mailbox. Your name is only stored in this browser.</p>
+      <p class="small-note">Your visitor ID and mailbox progress are saved online.</p>
       <div class="welcome-footer"><span>✧ EST. 200X</span><span>CONNECTION READY</span></div>
     </section>
   </main>
-  <script src="script.js"></script>
 </body>
 </html>

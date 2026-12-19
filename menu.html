@@ -5,6 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Electronic Mail - Mailbox</title>
   <link rel="stylesheet" href="style.css">
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+  <script src="firebase-config.js"></script>
+  <script defer src="script.js"></script>
 </head>
 <body>
   <main class="window">
@@ -12,9 +17,12 @@
     <section class="page">
       <div class="page-heading">
         <div><p class="eyebrow">MAIN DIRECTORY</p><h1>Mailbox menu</h1></div>
+      </div>
+      <!-- ปุ่มสองปุ่มอยู่ในแถวเดียวกัน: Preface ซ้าย, Collection ขวา -->
+      <div class="menu-actions">
+        <a class="button" href="preface.html">← PREFACE</a>
         <a class="button" href="collection.html">▣ COLLECTION</a>
       </div>
-      <div class="toolbar"><a class="button" href="preface.html">← PREFACE</a><span class="small-note">SELECT A MESSAGE OR EXPLORE</span></div>
       <div class="mail-layout">
         <aside class="decor-column">
           <button class="decoration" data-decor="0" aria-label="Change decoration">✦</button>
@@ -36,6 +44,5 @@
       <p id="decor-message" class="small-note decor-message">Some things here may be more than decoration...</p>
     </section>
   </main>
-  <script src="script.js"></script>
 </body>
 </html>
